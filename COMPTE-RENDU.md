@@ -143,9 +143,11 @@ réels et le back-end manquent, comme détaillé ci-dessous.
   complément du PNG existant.
 
 ### Code et maintenance
-- [x] **Versionning** : `git init` le 14/12 (+ `.gitignore`) ; premier commit
-  dès l'identité Git configurée (`git config user.name/email` absents sur
-  cette machine au moment des travaux).
+- [x] **Versionning** : `git init` le 14/12 (+ `.gitignore`, durci avant
+  publication : `.env*`, `*.pem/*.key`, `id_rsa*`… ignorés) ; premier commit
+  et push le 14/12 sur le dépôt **public** GitHub
+  `sokuna23-beep/neostratis` (branche `main`), après audit secrets
+  (aucune clé/token dans les 35 fichiers versionnés).
 - [x] **Tests dans le projet** (14/12) : suite jsdom déplacée dans `tests/`
   (53 assertions, dont P2) — `cd tests && npm install && npm test`.
 - [x] **Nettoyage** (14/12) : `assets/logo-full.png` inutilisé déplacé hors
@@ -205,8 +207,8 @@ réels et le back-end manquent, comme détaillé ci-dessous.
 - [x] Skip link, pièges à focus, repli sans JS (14/12) — contrastes restants
 - [ ] Tests Chrome/Safari/Firefox + mobile réel, Lighthouse ≥ cible
   → Chrome/Firefox headless OK (14/12) ; Safari/mobile/Lighthouse restants
-- [x] Git initialisé, tests versionnés, README à jour (14/12, commit en attente
-  d'identité Git)
+- [x] Git initialisé, tests versionnés, README à jour, dépôt GitHub public
+  publié (14/12)
 - [ ] Relecture humaine FR et EN par des natifs
 
 ---
