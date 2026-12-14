@@ -123,6 +123,15 @@ SEO, images responsive auto-hébergées…) — toutes vertes. Rejouer avec `cd 
   (photos toujours stock, à remplacer par des visuels NEOSTRATIS — voir
   `COMPTE-RENDU.md` P1)
 
+## Hébergement — Netlify
+
+Site 100 % statique hébergé sur **Netlify** (choisi le 14/12) : `netlify.toml`
+à la racine déclare `publish = "."` et aucun build (`command = ""`). Une fois
+le site créé sur Netlify et relié au dépôt GitHub, chaque push sur `main`
+redéploie la production (HTTPS automatique). Le formulaire de contact reste
+une démo tant qu'il n'est pas branché (Netlify Forms ou autre backend —
+voir `COMPTE-RENDU.md` P0).
+
 ## À compléter plus tard
 
 - **Projets** : visuels réels intégrés (Jokko Reserve, Jàppal Job, Kopar,

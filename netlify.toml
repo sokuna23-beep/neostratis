@@ -1,0 +1,7 @@
+# Netlify — site 100 % statique (HTML/CSS/JS vanilla), aucun build.
+# La racine du dépôt est le répertoire publié ; chaque push sur `main`
+# redéploie automatiquement la production (une fois le site créé sur
+# Netlify et relié à ce dépôt GitHub).
+[build]
+  command = ""
+  publish = "."
