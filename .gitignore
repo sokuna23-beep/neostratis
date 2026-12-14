@@ -1,0 +1,18 @@
+__MACOSX/
+.DS_Store
+*.zip
+node_modules/
+tests/node_modules/
+*.log
+
+# Secrets — ne jamais versionner (ajouté avant 1er push GitHub, 14/12)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.kdbx

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Sitemap : ajouter la ligne "Sitemap: https://<domaine>/sitemap.xml"
+# dès le nom de domaine définitif choisi.

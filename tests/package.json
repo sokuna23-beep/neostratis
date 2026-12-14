@@ -1,0 +1,13 @@
+{
+  "name": "neostratis-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tests fonctionnels jsdom du site NEOSTRATIS (aucune dépendance pour le site lui-même)",
+  "type": "module",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "jsdom": "^31.2.0"
+  }
+}
