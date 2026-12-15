@@ -18,7 +18,7 @@
   lightbox, chat widget, favicon animé, compteurs, marquees.
 - Sélecteur de langue FR/EN persistant, entièrement traduit (textes, placeholders,
   aria, titres de sections splittées, chat).
-- 53 assertions fonctionnelles jsdom vertes, versionnées dans `tests/`
+- 58 assertions fonctionnelles jsdom vertes, versionnées dans `tests/`
   (`cd tests && npm install && npm test`) — voir §4.
 
 **Le site est une maquette avancée, pas encore un site publiable** : les contenus
@@ -120,9 +120,17 @@ réels et le back-end manquent, comme détaillé ci-dessous.
   remplit le panneau du showreel, canvas et bouton pause masqués.
 - [ ] **Contrastes à revérifier** sur cas réels (vert texte sur blanc déjà
   corrigé via `--neo-green-text` ; valider l'ensemble au clavier complet).
+- [x] **Responsive revu** (15/12, retours utilisateurs) : header réparé
+  (logo tronqué, bouton menu hors écran ≤430px, nav sur le logo à 1024px —
+  désormais nav masquée ≤1080px, logo-word masqué ≤430px), showreel forcé
+  à 400px supprimé, accordéons dé-clipés, menu mobile scrollable, affiches
+  projets en `contain` ≤880px, typo mobile, zones tactiles. Vérifié en
+  navigateur piloté (Firefox) à 320/360/390/430/560/640/768/880/1024/1080/
+  1280/1440px : aucun débordement, burger dans l'écran partout.
 - [ ] **Tests navigateurs/appareils réels** : Chrome (headless, captures
-  hero/projets vérifiées le 14/12) et Firefox (headless) OK ; restent Safari
-  iOS et mobile/tablette réels (+ jsdom 53 assertions dans `tests/`).
+  hero/projets vérifiées le 14/12) et Firefox (headless, responsive 15/12)
+  OK ; restent Safari iOS et mobile/tablette réels (+ jsdom 58 assertions
+  dans `tests/`).
   Points sensibles : cartes sticky, Lenis tactile, panneau chat mobile,
   `offset-path` du halo de bouton (non supporté partout, repli invisible OK).
 
@@ -149,7 +157,7 @@ réels et le back-end manquent, comme détaillé ci-dessous.
   `sokuna23-beep/neostratis` (branche `main`), après audit secrets
   (aucune clé/token dans les 35 fichiers versionnés).
 - [x] **Tests dans le projet** (14/12) : suite jsdom déplacée dans `tests/`
-  (53 assertions, dont P2) — `cd tests && npm install && npm test`.
+  (58 assertions, dont P2) — `cd tests && npm install && npm test`.
 - [x] **Nettoyage** (14/12) : `assets/logo-full.png` inutilisé déplacé hors
   repo (sauvegarde `~/neostratis-backup-assets-20261214/`) ; originaux des
   logos redimensionnés conservés au même endroit.

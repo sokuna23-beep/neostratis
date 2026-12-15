@@ -130,6 +130,14 @@ const srcsetFilesOk = Array.from(responsiveImgs).every((img) =>
   img.getAttribute("srcset").split(",").map((s) => s.trim().split(" ")[0])
     .every((p) => fs.existsSync(root + p)) && img.hasAttribute("sizes"));
 check("all srcset files exist on disk + sizes attr", srcsetFilesOk);
+
+// ── Responsive overhaul (retours utilisateurs, 15/12) ──
+const css = fs.readFileSync(root + "styles.css", "utf8");
+check("responsive: logo-word masqué ≤430px (header tient en 320px)", css.includes(".logo-word{display:none}"));
+check("responsive: showreel sans min-height forcée ≤640px (400px)", css.includes(".showreel{min-height:0;aspect-ratio:4/3}"));
+check("responsive: accordéon services dé-clipé mobile", css.includes(".service.open .service-body{max-height:1150px}"));
+check("responsive: menu mobile scrollable", css.includes("overflow-y:auto}"));
+check("responsive: affiches projets en contain ≤880px", css.includes(".stack-card>img{object-fit:contain}"));
 check("noscript sphere fallback img (source HTML; jsdom+scripts ne parse pas <noscript>)", html.includes('class="sr-fallback"'));
 
 // lightbox focus trap + return focus

@@ -101,7 +101,7 @@ Après analyse des scripts Cosmos (`cs-ix-home`, `cs-navbar`, `cs-works`, `cs-fa
   (script inline) ; le logo header bascule sur sa version claire en mode sombre.
 
 Vérification fonctionnelle : suite de tests jsdom dans `tests/`
-(53 assertions : split, FR/EN, chat, lightbox, thème, pièges à focus,
+(58 assertions : split, FR/EN, chat, lightbox, thème, pièges à focus,
 SEO, images responsive auto-hébergées…) — toutes vertes. Rejouer avec `cd tests && npm install && npm test`
 (jsdom uniquement pour les tests, le site reste sans dépendance).
 
