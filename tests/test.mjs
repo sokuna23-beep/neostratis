@@ -166,10 +166,11 @@ check("chat Escape closes + focus back to toggle", document.activeElement.id ===
 
 // liens sociaux du footer (vrais liens, nouvel onglet, plus de href="#")
 const socialLinks = [...document.querySelectorAll('footer nav a[target="_blank"]')];
-check("footer: 2 liens sociaux réels (LinkedIn + Instagram)",
-  socialLinks.length === 2
+check("footer: 3 liens sociaux réels (LinkedIn + Instagram + TikTok)",
+  socialLinks.length === 3
   && socialLinks.some(a => a.href === "https://www.linkedin.com/in/neostratis-tech-33190b456")
-  && socialLinks.some(a => a.href === "https://www.instagram.com/neostratis"),
+  && socialLinks.some(a => a.href === "https://www.instagram.com/neostratis")
+  && socialLinks.some(a => a.href === "https://www.tiktok.com/@neostratis"),
   socialLinks.map(a => a.href).join(", "));
 check("footer: liens sociaux en noopener noreferrer",
   socialLinks.every(a => (a.rel || "").includes("noopener") && (a.rel || "").includes("noreferrer")));

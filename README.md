@@ -138,7 +138,7 @@ voir `COMPTE-RENDU.md` P0).
   identité NEOSTRATIS dans `assets/projects/`) — restent les URLs publiques
   des projets et d'éventuelles études de cas détaillées
 - **Email** : `hello@neostratis.com` est un placeholder (2 endroits dans `index.html` + `EMAIL` dans `script.js`)
-- **Réseaux sociaux** : LinkedIn et Instagram du footer sont branchés (16/12) ; reste l'URL TikTok
+- **Réseaux sociaux** : LinkedIn, Instagram et TikTok du footer sont branchés (16/12)
 - **Showreel** : remplacer le slideshow photo par votre vidéo réelle dans `.sr-slides`
 - **Formulaire** : démo — brancher sur votre boîte mail / CRM (fin de `script.js`)
 - **Photos d'équipe** : section Vision
