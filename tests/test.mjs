@@ -164,6 +164,17 @@ document.dispatchEvent(new window.KeyboardEvent("keydown", { key: "Escape", bubb
 await wait(60);
 check("chat Escape closes + focus back to toggle", document.activeElement.id === "chatToggle");
 
+// liens sociaux du footer (vrais liens, nouvel onglet, plus de href="#")
+const socialLinks = [...document.querySelectorAll('footer nav a[target="_blank"]')];
+check("footer: 2 liens sociaux réels (LinkedIn + Instagram)",
+  socialLinks.length === 2
+  && socialLinks.some(a => a.href === "https://www.linkedin.com/in/neostratis-tech-33190b456")
+  && socialLinks.some(a => a.href === "https://www.instagram.com/neostratis"),
+  socialLinks.map(a => a.href).join(", "));
+check("footer: liens sociaux en noopener noreferrer",
+  socialLinks.every(a => (a.rel || "").includes("noopener") && (a.rel || "").includes("noreferrer")));
+check("footer: aucun lien social mort (#)", ![...document.querySelectorAll("footer nav a")].some(a => a.getAttribute("href") === "#"));
+
 // FR strings for new UI
 document.querySelector('[data-set-lang="fr"]').click();
 await wait(150);

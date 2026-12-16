@@ -38,8 +38,11 @@ réels et le back-end manquent, comme détaillé ci-dessous.
 - [ ] **Coordonnées réelles** : `hello@neostratis.com` est un placeholder
   (index.html ×2, script.js, réponses du chat). Fournir : vrai email pro,
   téléphone/WhatsApp, adresse précise au Sénégal, ville/pays affichés.
-- [ ] **Réseaux sociaux** : les 4 liens du footer (LinkedIn, Instagram, Behance,
-  X) pointent sur `href="#"` — fournir les vraies URLs.
+- [ ] **Réseaux sociaux** : LinkedIn
+  (`linkedin.com/in/neostratis-tech-33190b456`) et Instagram
+  (`instagram.com/neostratis`) intégrés le 16/12 (nouvel onglet,
+  `noopener noreferrer`) ; Behance et X/Twitter (liens morts) retirés.
+  Reste : fournir l'URL **TikTok**.
 - [ ] **Bouton « Réserver un appel »** : il défile vers le formulaire, il n'y a
   aucune vraie réservation. Brancher un outil (Calendly, Google Calendar…) ou
   renommer le bouton.
